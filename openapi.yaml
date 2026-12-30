@@ -21,7 +21,7 @@ paths:
                 type: object
                 required: [id, name, email]
                 properties:
-                  id:
+                  user_id:
                     type: string
                   name:
                     type: string
